@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="750" rx="18" fill="#070b14"/>
+  <rect width="1200" height="56" rx="18" fill="#1e293b"/>
+  <rect y="38" width="1200" height="18" fill="#1e293b"/>
+  <circle cx="30" cy="28" r="7" fill="#f43f5e"/>
+  <circle cx="54" cy="28" r="7" fill="#f59e0b"/>
+  <circle cx="78" cy="28" r="7" fill="#10b981"/>
+  <rect x="300" y="14" width="600" height="28" rx="14" fill="#0f172a"/>
+  <text x="600" y="33" text-anchor="middle" fill="#94a3b8" font-size="13">https://datainsight.app/analytics-pipeline</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="56" width="230" height="694" fill="#0b1120"/>
+  <rect x="24" y="78" width="34" height="34" rx="9" fill="#06b6d4"/>
+  <text x="70" y="102" fill="#ffffff" font-size="19" font-weight="800">DataInsight</text>
+
+  <rect x="20" y="126" width="190" height="36" rx="8" fill="#06b6d4" fill-opacity="0.18"/>
+  <circle cx="42" cy="144" r="6" fill="#06b6d4"/>
+  <text x="60" y="150" fill="#ffffff" font-size="14" font-weight="700">Dashboard Analitik</text>
+
+  <circle cx="42" cy="190" r="6" fill="#475569"/>
+  <text x="60" y="196" fill="#94a3b8" font-size="14">Data Cleaning (ETL)</text>
+
+  <circle cx="42" cy="236" r="6" fill="#475569"/>
+  <text x="60" y="242" fill="#94a3b8" font-size="14">Dataset CSV / Excel</text>
+
+  <circle cx="42" cy="282" r="6" fill="#475569"/>
+  <text x="60" y="288" fill="#94a3b8" font-size="14">Visualisasi Tren</text>
+
+  <circle cx="42" cy="328" r="6" fill="#475569"/>
+  <text x="60" y="334" fill="#94a3b8" font-size="14">Ekspor Laporan</text>
+
+  <!-- Main Header -->
+  <text x="260" y="112" fill="#ffffff" font-size="24" font-weight="800">Pemrosesan Data &amp; Analisis Tren Penjualan</text>
+  <rect x="1010" y="84" width="150" height="36" rx="10" fill="#06b6d4"/>
+  <text x="1085" y="107" text-anchor="middle" fill="#070b14" font-size="13" font-weight="700">Ekspor Excel / CSV</text>
+
+  <!-- KPI Cards -->
+  <rect x="260" y="145" width="285" height="110" rx="14" fill="#111827" stroke="#1f2937"/>
+  <text x="282" y="180" fill="#94a3b8" font-size="13">Total Baris Data Terproses</text>
+  <text x="282" y="224" fill="#ffffff" font-size="28" font-weight="800">25.480 Baris</text>
+  <text x="282" y="244" fill="#10b981" font-size="12" font-weight="600">✓ 100% Data Tervalidasi &amp; Bersih</text>
+
+  <rect x="565" y="145" width="285" height="110" rx="14" fill="#111827" stroke="#1f2937"/>
+  <text x="587" y="180" fill="#94a3b8" font-size="13">Akurasi Klasifikasi / Prediksi</text>
+  <text x="587" y="224" fill="#22d3ee" font-size="28" font-weight="800">91.4%</text>
+  <text x="587" y="244" fill="#94a3b8" font-size="12">Python • Pandas • Scikit-Learn</text>
+
+  <rect x="870" y="145" width="290" height="110" rx="14" fill="#111827" stroke="#1f2937"/>
+  <text x="892" y="180" fill="#94a3b8" font-size="13">Efisiensi Waktu Rekapitulasi</text>
+  <text x="892" y="224" fill="#f97316" font-size="28" font-weight="800">3 Jam → 2 Menit</text>
+  <text x="892" y="244" fill="#94a3b8" font-size="12">Otomasi Script &amp; Query SQL</text>
+
+  <!-- Chart Area -->
+  <rect x="260" y="280" width="520" height="430" rx="14" fill="#111827" stroke="#1f2937"/>
+  <text x="285" y="318" fill="#e2e8f0" font-size="16" font-weight="700">Distribusi &amp; Tren Data Bulanan</text>
+  <line x1="290" y1="530" x2="750" y2="530" stroke="#1f2937" stroke-width="2"/>
+  <rect x="315" y="420" width="40" height="110" rx="6" fill="#06b6d4" fill-opacity="0.6"/>
+  <rect x="380" y="390" width="40" height="140" rx="6" fill="#06b6d4" fill-opacity="0.7"/>
+  <rect x="445" y="440" width="40" height="90" rx="6" fill="#06b6d4" fill-opacity="0.5"/>
+  <rect x="510" y="360" width="40" height="170" rx="6" fill="#06b6d4" fill-opacity="0.85"/>
+  <rect x="575" y="340" width="40" height="190" rx="6" fill="#f97316" fill-opacity="0.9"/>
+  <rect x="640" y="310" width="40" height="220" rx="6" fill="#10b981" fill-opacity="0.9"/>
+  <polyline points="335,410 400,380 465,430 530,350 595,330 660,300" fill="none" stroke="#fbbf24" stroke-width="3"/>
+
+  <rect x="285" y="570" width="470" height="115" rx="10" fill="#0b1220"/>
+  <text x="305" y="600" fill="#22d3ee" font-size="13" font-weight="700">Tahapan Pemrosesan Data (Data Pipeline):</text>
+  <text x="305" y="625" fill="#cbd5e1" font-size="12">1. Import Raw Data (CSV / Excel / SQL Database)</text>
+  <text x="305" y="646" fill="#cbd5e1" font-size="12">2. Data Cleaning (Hapus duplikat, normalisasi format &amp; missing value)</text>
+  <text x="305" y="667" fill="#cbd5e1" font-size="12">3. Agregasi Statistik &amp; Visualisasi Interaktif</text>
+
+  <!-- Right Table Summary -->
+  <rect x="800" y="280" width="360" height="430" rx="14" fill="#111827" stroke="#1f2937"/>
+  <text x="824" y="318" fill="#e2e8f0" font-size="16" font-weight="700">Ringkasan Kategori Data</text>
+
+  <rect x="820" y="340" width="320" height="62" rx="10" fill="#0b1220"/>
+  <text x="838" y="366" fill="#e2e8f0" font-size="14" font-weight="600">Kategori A — Transaksi Valid</text>
+  <text x="838" y="388" fill="#64748b" font-size="12">18.920 record</text>
+  <text x="1120" y="378" text-anchor="end" fill="#10b981" font-size="14" font-weight="700">74.2%</text>
+
+  <rect x="820" y="416" width="320" height="62" rx="10" fill="#0b1220"/>
+  <text x="838" y="442" fill="#e2e8f0" font-size="14" font-weight="600">Kategori B — Data Dikoreksi</text>
+  <text x="838" y="464" fill="#64748b" font-size="12">5.310 record</text>
+  <text x="1120" y="454" text-anchor="end" fill="#06b6d4" font-size="14" font-weight="700">20.8%</text>
+
+  <rect x="820" y="492" width="320" height="62" rx="10" fill="#0b1220"/>
+  <text x="838" y="518" fill="#e2e8f0" font-size="14" font-weight="600">Anomali / Duplikat Dihapus</text>
+  <text x="838" y="540" fill="#64748b" font-size="12">1.250 record</text>
+  <text x="1120" y="530" text-anchor="end" fill="#f97316" font-size="14" font-weight="700">5.0%</text>
+
+  <rect x="820" y="575" width="320" height="110" rx="10" fill="#06b6d4" fill-opacity="0.08" stroke="#06b6d4" stroke-opacity="0.3"/>
+  <text x="838" y="605" fill="#e2e8f0" font-size="13" font-weight="700">Insight Utama</text>
+  <text x="838" y="630" fill="#94a3b8" font-size="12">Otomasi pembersihan data mengurangi</text>
+  <text x="838" y="650" fill="#94a3b8" font-size="12">kesalahan input manual hingga 95%.</text>
+</svg>
+

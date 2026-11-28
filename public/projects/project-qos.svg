@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="750" rx="18" fill="#0C0A09"/>
+  <rect width="1200" height="56" rx="18" fill="#1C1714"/>
+  <rect y="38" width="1200" height="18" fill="#1C1714"/>
+  <circle cx="30" cy="28" r="7" fill="#f43f5e"/>
+  <circle cx="54" cy="28" r="7" fill="#f59e0b"/>
+  <circle cx="78" cy="28" r="7" fill="#10b981"/>
+  <rect x="280" y="14" width="640" height="28" rx="14" fill="#120F0D"/>
+  <text x="600" y="33" text-anchor="middle" fill="#B8B0A4" font-size="13">github.com/nofa054/project-qos — Laravel &amp; Python LSTM Wi-Fi QoS</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="56" width="240" height="694" fill="#14110F"/>
+  <rect x="24" y="78" width="36" height="36" rx="9" fill="#E88C5D"/>
+  <text x="72" y="102" fill="#FAF7F2" font-size="18" font-weight="800">QoS-LSTM</text>
+
+  <rect x="20" y="128" width="200" height="36" rx="8" fill="#E88C5D" fill-opacity="0.18"/>
+  <circle cx="42" cy="146" r="6" fill="#E88C5D"/>
+  <text x="60" y="151" fill="#FAF7F2" font-size="13" font-weight="700">Prediksi LSTM QoS</text>
+
+  <circle cx="42" cy="192" r="6" fill="#78716C"/>
+  <text x="60" y="197" fill="#B8B0A4" font-size="13">Dataset Parameter QoS</text>
+
+  <circle cx="42" cy="238" r="6" fill="#78716C"/>
+  <text x="60" y="243" fill="#B8B0A4" font-size="13">Throughput &amp; Bandwidth</text>
+
+  <circle cx="42" cy="284" r="6" fill="#78716C"/>
+  <text x="60" y="289" fill="#B8B0A4" font-size="13">Delay (Latency) &amp; Jitter</text>
+
+  <circle cx="42" cy="330" r="6" fill="#78716C"/>
+  <text x="60" y="335" fill="#B8B0A4" font-size="13">Packet Loss &amp; Evaluasi</text>
+
+  <!-- Header -->
+  <text x="270" y="108" fill="#FAF7F2" font-size="22" font-weight="800">Prediksi Kualitas Jaringan Wi-Fi (Metode LSTM - QoS)</text>
+  <rect x="1010" y="80" width="155" height="36" rx="10" fill="#E88C5D"/>
+  <text x="1087" y="103" text-anchor="middle" fill="#0C0A09" font-size="12" font-weight="700">Status: Baik (Good)</text>
+
+  <!-- 4 Parameter QoS Cards -->
+  <rect x="270" y="135" width="210" height="105" rx="14" fill="#161311" stroke="#29231E"/>
+  <text x="290" y="166" fill="#B8B0A4" font-size="12">Parameter 1: Throughput</text>
+  <text x="290" y="205" fill="#FAF7F2" font-size="24" font-weight="800">24.8 Mbps</text>
+  <text x="290" y="226" fill="#34d399" font-size="11" font-weight="600">● Kategori Sangat Baik</text>
+
+  <rect x="495" y="135" width="210" height="105" rx="14" fill="#161311" stroke="#29231E"/>
+  <text x="515" y="166" fill="#B8B0A4" font-size="12">Parameter 2: Delay / Latency</text>
+  <text x="515" y="205" fill="#E88C5D" font-size="24" font-weight="800">28.4 ms</text>
+  <text x="515" y="226" fill="#34d399" font-size="11" font-weight="600">● &lt; 150 ms (Sangat Baik)</text>
+
+  <rect x="720" y="135" width="210" height="105" rx="14" fill="#161311" stroke="#29231E"/>
+  <text x="740" y="166" fill="#B8B0A4" font-size="12">Parameter 3: Jitter</text>
+  <text x="740" y="205" fill="#F3B391" font-size="24" font-weight="800">4.12 ms</text>
+  <text x="740" y="226" fill="#E88C5D" font-size="11" font-weight="600">● Stabil (0 - 75 ms)</text>
+
+  <rect x="945" y="135" width="220" height="105" rx="14" fill="#161311" stroke="#29231E"/>
+  <text x="965" y="166" fill="#B8B0A4" font-size="12">Parameter 4: Packet Loss</text>
+  <text x="965" y="205" fill="#FAF7F2" font-size="24" font-weight="800">0.35 %</text>
+  <text x="965" y="226" fill="#34d399" font-size="11" font-weight="600">● &lt; 2% (Sangat Baik)</text>
+
+  <!-- Main LSTM Prediction vs Actual Chart -->
+  <rect x="270" y="265" width="560" height="445" rx="14" fill="#161311" stroke="#29231E"/>
+  <text x="295" y="302" fill="#FAF7F2" font-size="16" font-weight="700">Grafik Data Aktual vs Prediksi LSTM (Time-Series QoS)</text>
+  <circle cx="615" cy="297" r="5" fill="#F3B391"/>
+  <text x="627" y="302" fill="#B8B0A4" font-size="12">Data Aktual</text>
+  <circle cx="715" cy="297" r="5" fill="#E88C5D"/>
+  <text x="727" y="302" fill="#B8B0A4" font-size="12">Prediksi LSTM</text>
+
+  <line x1="300" y1="350" x2="800" y2="350" stroke="#29231E" stroke-dasharray="4 4"/>
+  <line x1="300" y1="420" x2="800" y2="420" stroke="#29231E" stroke-dasharray="4 4"/>
+  <line x1="300" y1="490" x2="800" y2="490" stroke="#29231E" stroke-dasharray="4 4"/>
+  <line x1="300" y1="560" x2="800" y2="560" stroke="#332B25" stroke-width="2"/>
+
+  <polyline points="310,490 365,450 420,465 475,400 530,425 585,375 640,395 695,355 750,370 795,340" fill="none" stroke="#F3B391" stroke-width="3.5"/>
+  <polyline points="310,498 365,458 420,460 475,408 530,420 585,382 640,390 695,362 750,366 795,345" fill="none" stroke="#E88C5D" stroke-width="3.5" stroke-dasharray="8 4"/>
+
+  <rect x="295" y="590" width="510" height="95" rx="10" fill="#0C0A09"/>
+  <text x="315" y="618" fill="#E88C5D" font-size="13" font-weight="700">Integrasi Laravel &amp; Python LSTM:</text>
+  <text x="315" y="642" fill="#B8B0A4" font-size="12">1. Preprocessing Data QoS &amp; Pemodelan Prediksi Deret Waktu dengan Python</text>
+  <text x="315" y="664" fill="#B8B0A4" font-size="12">2. Visualisasi &amp; Antarmuka Monitoring Web Menggunakan Laravel (PHP &amp; Blade)</text>
+
+  <!-- Right Panel -->
+  <rect x="850" y="265" width="315" height="445" rx="14" fill="#161311" stroke="#29231E"/>
+  <text x="874" y="302" fill="#FAF7F2" font-size="16" font-weight="700">Spesifikasi Proyek</text>
+
+  <rect x="870" y="325" width="275" height="72" rx="10" fill="#0C0A09"/>
+  <text x="888" y="352" fill="#78716C" font-size="12">Metode Prediksi</text>
+  <text x="888" y="378" fill="#FAF7F2" font-size="15" font-weight="700">Long Short-Term Memory</text>
+
+  <rect x="870" y="410" width="275" height="72" rx="10" fill="#0C0A09"/>
+  <text x="888" y="437" fill="#78716C" font-size="12">Stack Aplikasi</text>
+  <text x="888" y="462" fill="#F3B391" font-size="13" font-weight="600">Laravel (Blade) + Python</text>
+
+  <rect x="870" y="495" width="275" height="72" rx="10" fill="#0C0A09"/>
+  <text x="888" y="522" fill="#78716C" font-size="12">Repositori GitHub</text>
+  <text x="888" y="547" fill="#E88C5D" font-size="13" font-weight="700">github.com/nofa054/project-qos</text>
+
+  <rect x="870" y="582" width="275" height="104" rx="10" fill="#E88C5D" fill-opacity="0.1" stroke="#E88C5D" stroke-opacity="0.3"/>
+  <text x="888" y="610" fill="#FAF7F2" font-size="13" font-weight="700">Studi Kasus</text>
+  <text x="888" y="632" fill="#B8B0A4" font-size="12">Prediksi kualitas jaringan Wi-Fi</text>
+  <text x="888" y="650" fill="#B8B0A4" font-size="12">Kos Griya Khaisanu berdasarkan</text>
+  <text x="888" y="668" fill="#B8B0A4" font-size="12">4 parameter Quality of Service.</text>
+</svg>

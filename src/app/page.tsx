@@ -242,25 +242,23 @@ export default function PortfolioPage() {
             <div className="lg:col-span-8 space-y-6">
               <p className="text-justify text-base sm:text-lg leading-relaxed text-[#B8B0A4]">
                 Saya merupakan lulusan S1 Informatika Universitas Muhammadiyah
-                Semarang dengan IPK 3.63 / 4.00 yang berfokus pada pengembangan
-                dan pemeliharaan aplikasi web modern (Next.js, React, Laravel),
-                perancangan database relasional, pembuatan API, serta integrasi
-                layanan berbasis AI/Python.
+                Semarang dengan IPK 3.63 / 4.00 yang memiliki minat utama di
+                bidang Frontend dan Fullstack Web Development. Saya terbiasa
+                membangun antarmuka web yang responsif, merancang struktur
+                database relasional yang rapi, serta menghubungkan aplikasi web
+                dengan layanan backend.
               </p>
 
               <p className="text-justify text-sm sm:text-base leading-relaxed text-[#B8B0A4]">
-                Saya terbiasa merapikan struktur aplikasi web, memisahkan layer
-                antarmuka (Frontend) dengan layanan API dan database (Backend)
-                untuk mendukung arsitektur yang modular dan siap dikembangkan ke
-                microservices, serta mengambil alih tugas pengembangan secara
-                terstruktur sesuai arahan supervisor. Pengalaman saya mencakup
-                pembangunan sistem manajemen 800+ data aset dan metadata dokumen
-                (RuangKu / SIMABAR) di Dinkominfotik Kabupaten Brebes,
-                pengelolaan formulir dokumen sertifikasi (APL) serta optimasi
-                performa, SEO, dan aksesibilitas web di LSP UNIMUS, hingga
-                integrasi aplikasi web dengan model AI/Machine Learning berbasis
-                Python yang disertai pengujian, keamanan data, dan dokumentasi
-                teknis.
+                Melalui pengalaman freelance, magang, dan proyek kuliah, saya
+                telah mengerjakan pengembangan serta penataan halaman dan
+                formulir dokumen sertifikasi (APL) untuk website LSP UNIMUS
+                menggunakan WordPress Elementor, membangun modul backend dan
+                database pada sistem manajemen aset RuangKu (SIMABAR) di
+                Dinkominfotik Kabupaten Brebes untuk mengelola 800+ data
+                inventaris, hingga mengintegrasikan dashboard Laravel dengan
+                model prediksi kualitas jaringan berbasis Python (LSTM) untuk
+                tugas akhir.
               </p>
 
               <div className="grid grid-cols-3 gap-6 pt-6 border-t border-[#26201B]">

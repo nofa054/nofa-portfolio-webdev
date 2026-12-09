@@ -30,20 +30,18 @@ export interface Certification {
 export const portfolioData = {
   profile: {
     name: "Nofa Amandasari",
-    role: "Web Developer — Frontend, Backend API & AI Integration",
-    // Menjawab langsung kebutuhan Frontend Developer & Web Dev + AI Knowledge Base Assistant
+    role: "Frontend & Fullstack Web Developer",
     tagline:
-      "Berfokus membangun dan merapikan aplikasi web modern (Next.js, React, Laravel), memisahkan arsitektur Frontend dengan REST API & database relasional, serta mengintegrasikan pemrosesan dokumen dan modul AI berbasis Python dengan perhatian penuh pada performa, SEO, keamanan data, dan dokumentasi.",
+      "Berfokus membangun antarmuka web yang responsif dan sistem backend berbasis database relasional menggunakan Next.js, React, Laravel, dan MySQL. Terbiasa mengelola struktur kode yang rapi serta mengintegrasikan pemrosesan data Python ke dalam aplikasi web.",
     heroChips: [
-      "Next.js",
-      "React",
-      "JavaScript",
       "HTML & CSS",
+      "JavaScript",
+      "React",
+      "Next.js",
       "PHP & Laravel",
-      "REST API & Modular Architecture",
       "MySQL & Oracle SQL",
-      "Python & AI Integration",
-      "Web Performance & SEO",
+      "Python",
+      "WordPress",
       "Git & GitHub",
     ],
     location: "Semarang, Jawa Tengah",
@@ -85,36 +83,36 @@ export const portfolioData = {
 
   skills: [
     {
-      category: "Frontend & Modular Web Architecture",
+      category: "Frontend Development",
       description:
-        "Merapikan antarmuka aplikasi, memisahkan layer web & API, serta optimasi performa.",
+        "Membangun antarmuka web yang responsif, rapi, dan nyaman digunakan.",
       items: [
-        { name: "Next.js, React & Modern JavaScript", level: 88 },
-        { name: "HTML5, CSS3 & UI Refactoring (Merapikan Aplikasi)", level: 94 },
-        { name: "Pemisahan Frontend & Integrasi REST API", level: 90 },
-        { name: "Audit Web (Performa, SEO & Aksesibilitas)", level: 90 },
+        { name: "HTML, CSS & Desain Responsif", level: 92 },
+        { name: "JavaScript (ES6+)", level: 88 },
+        { name: "React & Next.js", level: 85 },
+        { name: "WordPress & Elementor", level: 88 },
       ],
     },
     {
-      category: "Backend API, Database & AI Integration",
+      category: "Backend & Database",
       description:
-        "Pembuatan API, pengelolaan database relasional, metadata dokumen, dan integrasi Python AI.",
+        "Mengelola alur data aplikasi, logika server, dan struktur basis data relasional.",
       items: [
-        { name: "Database Relasional (MySQL, Oracle SQL) & Metadata", level: 92 },
-        { name: "Backend & REST API (Laravel, PHP & Konsep NestJS)", level: 90 },
-        { name: "Integrasi Python AI / Machine Learning ke Web", level: 88 },
-        { name: "Keamanan Data, Validasi & Ekstraksi Dokumen", level: 90 },
+        { name: "PHP & Laravel Framework", level: 90 },
+        { name: "MySQL & Basis Data Relasional", level: 90 },
+        { name: "Oracle SQL & Pengolahan Query", level: 86 },
+        { name: "Integrasi REST API", level: 84 },
       ],
     },
     {
-      category: "Refaktor, Pengujian & Dokumentasi",
+      category: "Pemrosesan Data & Alur Kerja",
       description:
-        "Kesiapan mengambil alih pengembangan dari supervisor dengan kode rapi & terdokumentasi.",
+        "Mendukung pengolahan data teknis, pengujian fitur, serta kolaborasi tim.",
       items: [
-        { name: "Modularisasi Kode (Persiapan Microservices)", level: 88 },
-        { name: "Pengujian Sistem (Testing) & Pemeliharaan Web", level: 92 },
-        { name: "Dokumentasi Teknis & Adaptasi Cepat Codebase", level: 94 },
-        { name: "Git & GitHub Workflow (@nofa054)", level: 90 },
+        { name: "Python & Pemodelan Data (LSTM)", level: 85 },
+        { name: "Git & GitHub Workflow", level: 88 },
+        { name: "Pengujian Fungsional & Debugging", level: 86 },
+        { name: "Dokumentasi Sistem & Kerja Tim", level: 90 },
       ],
     },
   ],
@@ -123,18 +121,17 @@ export const portfolioData = {
     {
       id: "simabar",
       title:
-        "RuangKu (SIMABAR) — Sistem Informasi Manajemen Aset, Metadata Dokumen & Inventori",
+        "RuangKu (SIMABAR) — Sistem Informasi Manajemen Aset & Inventaris",
       category: "Sistem Informasi",
-      role: "Web Developer Intern (Backend, API & Database — Dinkominfotik Brebes)",
+      role: "Web Developer Intern — Backend & Database (Dinkominfotik Brebes)",
       imageUrl: "/projects/simabar-1.jpg",
       images: ["/projects/simabar-1.jpg", "/projects/simabar-2.png"],
       description:
-        "Dikembangkan saat magang di Dinas Komunikasi, Informatika dan Statistik (Dinkominfotik) Kabupaten Brebes untuk merapikan dan memusatkan pengelolaan 800+ data aset beserta metadata dokumen inventaris (Data KIB B). Dibangun dengan memisahkan logika pengelolaan data backend/database relasional dan antarmuka web agar mendukung pencarian cepat, pemfilteran kondisi aset, validasi keamanan data, pengujian fungsionalitas, serta ekspor dokumen laporan secara terstruktur.",
+        "Dikembangkan saat magang di Dinas Komunikasi, Informatika dan Statistik (Dinkominfotik) Kabupaten Brebes untuk menggantikan pencatatan inventaris yang sebelumnya masih tersebar. Melalui perancangan database relasional MySQL serta pengembangan fitur backend dengan PHP dan Laravel, sistem ini memusatkan pengelolaan 800+ data aset instansi (Data KIB B) lengkap dengan fitur pencarian cepat, pemfilteran kondisi barang, serta ekspor laporan.",
       tech: [
         "Laravel",
         "PHP",
-        "MySQL (Relational DB)",
-        "REST API & Metadata",
+        "MySQL",
         "JavaScript",
         "HTML & CSS",
       ],
@@ -143,17 +140,17 @@ export const portfolioData = {
     {
       id: "project-qos",
       title:
-        "Integrasi Web & AI Prediction Engine — Dashboard Monitoring Kualitas Jaringan (LSTM)",
+        "Dashboard Monitoring & Prediksi Kualitas Jaringan Wi-Fi (LSTM)",
       category: "Web Application",
-      role: "Fullstack Web & AI Integration Developer (Skripsi)",
+      role: "Fullstack Web Developer & Peneliti (Tugas Akhir)",
       imageUrl: "/projects/project-qos.jpg",
       description:
-        "Mengimplementasikan pemisahan arsitektur antara antarmuka aplikasi web (Laravel) dengan layanan pemrosesan AI/Machine Learning berbasis Python (Long Short-Term Memory). Sistem ini mengekstraksi dan memproses data parameter jaringan secara real-time, menyimpannya ke dalam database terstruktur, lalu menyajikan hasil analisis dan prediksi cerdas melalui endpoint terintegrasi yang terdokumentasi dan mudah dipelihara.",
+        "Penelitian tugas akhir untuk memantau kondisi jaringan Wi-Fi secara berkala sekaligus memprediksi kualitas koneksi ke depan berdasarkan parameter Quality of Service (Throughput, Delay, Jitter, dan Packet Loss). Saya membangun dashboard berbasis Laravel dan MySQL yang terhubung dengan model Long Short-Term Memory (LSTM) menggunakan Python untuk menampilkan grafik real-time, klasifikasi kualitas jaringan, dan riwayat pengukuran secara otomatis.",
       tech: [
         "Laravel (Blade)",
-        "Python (AI / LSTM)",
-        "API & Service Separation",
-        "MySQL Database",
+        "PHP",
+        "Python (LSTM)",
+        "MySQL",
         "JavaScript",
         "HTML & CSS",
       ],
@@ -162,17 +159,16 @@ export const portfolioData = {
     {
       id: "webcraft-pos",
       title:
-        "WebCraft POS — Aplikasi Web Transaksi, Katalog & Pelaporan Modular",
+        "WebCraft POS — Aplikasi Kasir (Point of Sale) & Manajemen Stok",
       category: "Web & Database",
-      role: "Web & Database Developer",
+      role: "Fullstack Web Developer",
       imageUrl: "/projects/webcraft-pos.jpg",
       description:
-        "Merancang dan merapikan arsitektur aplikasi Point of Sale (POS) berbasis web dengan memisahkan modul layanan transaksi kasir, manajemen katalog & stok, serta pembuatan dokumen laporan/struk. Dilengkapi validasi keamanan input data, struktur database relasional yang bersih, serta antarmuka responsif dengan performa muat yang optimal.",
+        "Aplikasi kasir berbasis web yang dirancang untuk membantu pencatatan transaksi penjualan, pengelolaan stok barang, dan rekap laporan secara lebih rapi dibandingkan pencatatan manual. Dibangun menggunakan Laravel dan MySQL dengan struktur database relasional untuk mencatat detail produk, riwayat transaksi, serta menyediakan antarmuka kasir yang praktis digunakan.",
       tech: [
         "Laravel",
         "PHP",
-        "MySQL (Relational DB)",
-        "Modular Architecture",
+        "MySQL",
         "JavaScript",
         "HTML & CSS",
       ],
@@ -188,14 +184,13 @@ export const portfolioData = {
       period: "November 2026",
       type: "Freelance",
       description: [
-        "Mengambil alih dan mengeksekusi pengembangan serta perapian antarmuka halaman utama, profil, skema sertifikasi, layanan, struktur informasi, hingga pengelolaan formulir dokumen sertifikasi (APL) agar responsif, memenuhi standar performa, SEO, dan aksesibilitas, serta mudah dinavigasi pengguna.",
+        "Membangun dan menyesuaikan antarmuka halaman utama, profil, skema sertifikasi, layanan, informasi, serta formulir dokumen sertifikasi (APL) menggunakan WordPress Elementor agar responsif, rapi, dan mudah dinavigasi pengguna.",
       ],
       skills: [
-        "Web Maintenance & Audit",
-        "Pengelolaan Dokumen (APL)",
-        "SEO & Aksesibilitas",
         "WordPress & Elementor",
         "HTML & CSS",
+        "Desain Responsif",
+        "Formulir Dokumen (APL)",
       ],
     },
     {
@@ -205,25 +200,29 @@ export const portfolioData = {
       period: "Program Magang",
       type: "Magang Instansi",
       description: [
-        "Merancang struktur database relasional (MySQL), memisahkan modul pengelolaan data backend dengan tampilan frontend pada sistem informasi RuangKu (SIMABAR), serta melaksanakan pengujian, validasi keamanan data, dan penyusunan dokumentasi teknis untuk pengelolaan 800+ data aset inventaris instansi (Data KIB B) sesuai arahan supervisor.",
+        "Merancang struktur database relasional (MySQL) dan mengembangkan fitur backend pada sistem informasi manajemen aset RuangKu (SIMABAR) menggunakan PHP, Laravel, HTML, CSS, dan JavaScript untuk mengelola, memfilter kondisi barang, serta mengekspor laporan 800+ data aset inventaris instansi (Data KIB B).",
       ],
       skills: [
-        "Backend & API",
-        "Relational Database (MySQL)",
-        "Laravel & PHP",
-        "Testing & Dokumentasi",
-        "Keamanan Data",
+        "PHP & Laravel",
+        "MySQL",
+        "Backend Development",
+        "HTML, CSS & JavaScript",
       ],
     },
     {
       role: "Sarjana Informatika — S1 Informatika (IPK 3.63 / 4.00)",
       organization: "Universitas Muhammadiyah Semarang (UNIMUS)",
-      period: "Pendidikan S1",
+      period: "2022 – 2026",
       type: "Pendidikan Tinggi",
       description: [
-        "Menempuh pendidikan S1 Informatika dengan fokus pada rekayasa perangkat lunak, arsitektur web modern (Next.js, React, Laravel), perancangan sistem basis data relasional (Oracle SQL & MySQL), serta integrasi model kecerdasan buatan (Python) ke dalam aplikasi web.",
+        "Menempuh pendidikan S1 Informatika dengan fokus pada pengembangan aplikasi web, perancangan sistem basis data relasional (Oracle SQL & MySQL), serta pengolahan data dan pemodelan Machine Learning berbasis Python (Long Short-Term Memory / LSTM) pada penelitian tugas akhir mengenai prediksi kualitas jaringan Wi-Fi.",
       ],
-      skills: ["Next.js & React", "Laravel", "Oracle & MySQL", "Python AI Integration"],
+      skills: [
+        "Web Development",
+        "MySQL & Oracle SQL",
+        "Python",
+        "Machine Learning (LSTM)",
+      ],
     },
   ] as Experience[],
 

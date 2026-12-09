@@ -34,14 +34,14 @@ export const portfolioData = {
     tagline:
       "Berfokus membangun antarmuka web yang responsif dan sistem backend berbasis database relasional menggunakan Next.js, React, Laravel, dan MySQL. Terbiasa mengelola struktur kode yang rapi serta mengintegrasikan pemrosesan data Python ke dalam aplikasi web.",
     heroChips: [
-      "HTML & CSS",
+      "PHP",
+      "Laravel",
+      "MVC Architecture",
+      "MySQL / MariaDB",
       "JavaScript",
-      "React",
-      "Next.js",
-      "PHP & Laravel",
-      "MySQL & Oracle SQL",
-      "Python",
-      "WordPress",
+      "React & Next.js",
+      "Tailwind CSS",
+      "REST API",
       "Git & GitHub",
     ],
     location: "Semarang, Jawa Tengah",
@@ -62,7 +62,7 @@ export const portfolioData = {
 
   stats: [
     { label: "IPK Akademik", value: "3.63", sub: "Skala 4.00 • UNIMUS" },
-    { label: "Proyek Web", value: "3+", sub: "Laravel, PHP & Database" },
+    { label: "Proyek Web", value: "3+", sub: "PHP, Laravel & React/Next.js" },
     { label: "Sertifikat", value: "6+", sub: "Komdigi, Oracle Academy & MySkill" },
   ],
 
@@ -83,36 +83,51 @@ export const portfolioData = {
 
   skills: [
     {
-      category: "Frontend Development",
-      description:
-        "Membangun antarmuka web yang responsif, rapi, dan nyaman digunakan.",
-      items: [
-        { name: "HTML, CSS & Desain Responsif", level: 92 },
-        { name: "JavaScript (ES6+)", level: 88 },
-        { name: "React & Next.js", level: 85 },
-        { name: "WordPress & Elementor", level: 88 },
-      ],
-    },
-    {
       category: "Backend & Database",
       description:
-        "Mengelola alur data aplikasi, logika server, dan struktur basis data relasional.",
+        "Pengelolaan logika server, struktur database relasional, autentikasi, dan integrasi API.",
       items: [
-        { name: "PHP & Laravel Framework", level: 90 },
-        { name: "MySQL & Basis Data Relasional", level: 90 },
-        { name: "Oracle SQL & Pengolahan Query", level: 86 },
-        { name: "Integrasi REST API", level: 84 },
+        "PHP",
+        "Laravel",
+        "Arsitektur MVC",
+        "MySQL / MariaDB",
+        "REST API",
+        "Auth & Proteksi CSRF",
       ],
     },
     {
-      category: "Pemrosesan Data & Alur Kerja",
+      category: "Frontend",
       description:
-        "Mendukung pengolahan data teknis, pengujian fitur, serta kolaborasi tim.",
+        "Pembuatan antarmuka web yang responsif, rapi, dan interaktif untuk berbagai perangkat.",
       items: [
-        { name: "Python & Pemodelan Data (LSTM)", level: 85 },
-        { name: "Git & GitHub Workflow", level: 88 },
-        { name: "Pengujian Fungsional & Debugging", level: 86 },
-        { name: "Dokumentasi Sistem & Kerja Tim", level: 90 },
+        "JavaScript",
+        "React.js",
+        "Next.js",
+        "HTML & CSS",
+        "Tailwind CSS",
+        "Bootstrap 5",
+      ],
+    },
+    {
+      category: "Tools & Alur Kerja",
+      description:
+        "Perangkat pengembangan modern untuk kolaborasi kode dan efisiensi pengerjaan proyek.",
+      items: [
+        "Git & GitHub",
+        "Node.js & npm",
+        "VS Code",
+        "AI-Assisted Development",
+      ],
+    },
+    {
+      category: "Pendukung & Praktik Teknis",
+      description:
+        "Kemampuan pengujian, dokumentasi, serta pengolahan data dan basis data lanjutan.",
+      items: [
+        "Debugging & Optimasi",
+        "Dokumentasi Teknis",
+        "Python & Flask",
+        "Oracle SQL",
       ],
     },
   ],
@@ -127,11 +142,10 @@ export const portfolioData = {
       imageUrl: "/projects/simabar-1.jpg",
       images: ["/projects/simabar-1.jpg", "/projects/simabar-2.png"],
       description:
-        "Dikembangkan saat magang di Dinas Komunikasi, Informatika dan Statistik (Dinkominfotik) Kabupaten Brebes untuk menggantikan pencatatan inventaris yang sebelumnya masih tersebar. Melalui perancangan database relasional MySQL serta pengembangan fitur backend dengan PHP dan Laravel, sistem ini memusatkan pengelolaan 800+ data aset instansi (Data KIB B) lengkap dengan fitur pencarian cepat, pemfilteran kondisi barang, serta ekspor laporan.",
+        "Dikembangkan saat magang di Dinas Komunikasi, Informatika dan Statistik (Dinkominfotik) Kabupaten Brebes untuk menggantikan pencatatan inventaris yang sebelumnya masih tersebar. Melalui perancangan database relasional MySQL serta pengembangan fitur backend menggunakan PHP, sistem ini memusatkan pengelolaan 800+ data aset instansi (Data KIB B) lengkap dengan fitur pencarian cepat, pemfilteran kondisi barang, mutasi aset, serta ekspor laporan.",
       tech: [
-        "Laravel",
         "PHP",
-        "MySQL",
+        "MySQL / MariaDB",
         "JavaScript",
         "HTML & CSS",
       ],
@@ -145,14 +159,14 @@ export const portfolioData = {
       role: "Fullstack Web Developer & Peneliti (Tugas Akhir)",
       imageUrl: "/projects/project-qos.jpg",
       description:
-        "Penelitian tugas akhir untuk memantau kondisi jaringan Wi-Fi secara berkala sekaligus memprediksi kualitas koneksi ke depan berdasarkan parameter Quality of Service (Throughput, Delay, Jitter, dan Packet Loss). Saya membangun dashboard berbasis Laravel dan MySQL yang terhubung dengan model Long Short-Term Memory (LSTM) menggunakan Python untuk menampilkan grafik real-time, klasifikasi kualitas jaringan, dan riwayat pengukuran secara otomatis.",
+        "Penelitian tugas akhir untuk memantau kondisi jaringan Wi-Fi secara berkala sekaligus memprediksi kualitas koneksi berdasarkan parameter Quality of Service (Throughput, Delay, Jitter, dan Packet Loss). Saya membangun dashboard berbasis Laravel (MVC) dan Tailwind CSS yang terhubung dengan REST API Python (Flask) berisi model Long Short-Term Memory (LSTM) untuk menampilkan grafik real-time dan hasil prediksi secara otomatis.",
       tech: [
-        "Laravel (Blade)",
+        "Laravel (MVC)",
         "PHP",
-        "Python (LSTM)",
-        "MySQL",
+        "Tailwind CSS",
+        "Python (Flask REST API & LSTM)",
+        "MySQL / MariaDB",
         "JavaScript",
-        "HTML & CSS",
       ],
       repoUrl: "https://github.com/nofa054/project-qos",
     },
@@ -164,13 +178,13 @@ export const portfolioData = {
       role: "Fullstack Web Developer",
       imageUrl: "/projects/webcraft-pos.jpg",
       description:
-        "Aplikasi kasir berbasis web yang dirancang untuk membantu pencatatan transaksi penjualan, pengelolaan stok barang, dan rekap laporan secara lebih rapi dibandingkan pencatatan manual. Dibangun menggunakan Laravel dan MySQL dengan struktur database relasional untuk mencatat detail produk, riwayat transaksi, serta menyediakan antarmuka kasir yang praktis digunakan.",
+        "Aplikasi kasir berbasis web yang dirancang untuk membantu pencatatan transaksi penjualan, pengelolaan stok barang, dan rekap laporan UMKM secara terstruktur. Dibangun menggunakan PHP 8 dengan arsitektur MVC, MySQL PDO, dan Bootstrap 5, serta dilengkapi autentikasi berbasis role (RBAC), password hashing, proteksi CSRF, dan ekspor laporan Excel maupun PDF.",
       tech: [
-        "Laravel",
-        "PHP",
-        "MySQL",
+        "PHP 8 (MVC)",
+        "MySQL (PDO)",
+        "Security (RBAC & CSRF)",
+        "Bootstrap 5",
         "JavaScript",
-        "HTML & CSS",
       ],
       repoUrl: "https://github.com/nofa054/webcraft-pos",
     },
@@ -200,11 +214,11 @@ export const portfolioData = {
       period: "Program Magang",
       type: "Magang Instansi",
       description: [
-        "Merancang struktur database relasional (MySQL) dan mengembangkan fitur backend pada sistem informasi manajemen aset RuangKu (SIMABAR) menggunakan PHP, Laravel, HTML, CSS, dan JavaScript untuk mengelola, memfilter kondisi barang, serta mengekspor laporan 800+ data aset inventaris instansi (Data KIB B).",
+        "Merancang struktur database relasional (MySQL) dan mengembangkan fitur backend pada sistem informasi manajemen aset RuangKu (SIMABAR) menggunakan PHP, HTML, CSS, dan JavaScript untuk mengelola, memfilter kondisi barang, serta mengekspor laporan 800+ data aset inventaris instansi (Data KIB B).",
       ],
       skills: [
-        "PHP & Laravel",
-        "MySQL",
+        "PHP",
+        "MySQL / MariaDB",
         "Backend Development",
         "HTML, CSS & JavaScript",
       ],

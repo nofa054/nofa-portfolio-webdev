@@ -15,6 +15,10 @@ import {
   ZoomIn,
   ChevronLeft,
   ChevronRight,
+  Server,
+  Layout,
+  Wrench,
+  ShieldCheck,
 } from "lucide-react";
 
 export default function PortfolioPage() {
@@ -22,6 +26,7 @@ export default function PortfolioPage() {
     portfolioData;
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [activeSkillTab, setActiveSkillTab] = useState<string>("Semua");
   const [showAllCerts, setShowAllCerts] = useState(false);
   const [activeCertificate, setActiveCertificate] =
     useState<Certification | null>(null);
@@ -280,42 +285,124 @@ export default function PortfolioPage() {
 
         {/* ================= KEAHLIAN TEKNIS (SETELAH TENTANG SAYA) ================= */}
         <section id="skills" className="py-20 border-t border-[#26201B]">
-          <div className="mb-10">
-            <h2 className="font-serif-editorial italic text-4xl sm:text-5xl font-normal text-[#FAF7F2]">
-              Keahlian Teknis
-            </h2>
+          <div className="mb-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div>
+              <h2 className="font-serif-editorial italic text-4xl sm:text-5xl font-normal text-[#FAF7F2]">
+                Keahlian Teknis
+              </h2>
+              <p className="mt-2 text-xs sm:text-sm text-[#8C837A]">
+                Teknologi dan praktik kerja yang diterapkan langsung pada proyek web &amp; repositori GitHub.
+              </p>
+            </div>
+
+            {/* Filter Tab Interaktif */}
+            <div className="flex flex-wrap gap-2">
+              {["Semua", ...skills.map((g) => g.category)].map((tab) => {
+                const isActive = activeSkillTab === tab;
+                return (
+                  <button
+                    key={tab}
+                    type="button"
+                    onClick={() => setActiveSkillTab(tab)}
+                    className={`rounded-full px-4 py-1.5 text-xs font-semibold transition duration-200 ${
+                      isActive
+                        ? "bg-gradient-to-r from-[#E06D3B] to-[#E89B5D] text-[#0C0A09] shadow-md shadow-[#E06D3B]/20"
+                        : "border border-[#29231E] bg-[#161311] text-[#B8B0A4] hover:border-[#E88C5D]/40 hover:text-[#FAF7F2]"
+                    }`}
+                  >
+                    {tab}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {skills.map((group) => (
-              <div
-                key={group.category}
-                className="rounded-3xl border border-[#29231E] bg-[#161311]/90 p-6"
-              >
-                <h3 className="text-base font-bold text-[#FAF7F2]">
-                  {group.category}
-                </h3>
-                <p className="mt-1 text-xs text-[#78716C]">
-                  {group.description}
-                </p>
-                <div className="mt-5 space-y-4">
-                  {group.items.map((sk) => (
-                    <div key={sk.name}>
-                      <div className="flex justify-between text-xs mb-1.5">
-                        <span className="text-[#B8B0A4]">{sk.name}</span>
-                        <span className="text-[#E88C5D]">{sk.level}%</span>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            {skills
+              .filter(
+                (group) =>
+                  activeSkillTab === "Semua" || group.category === activeSkillTab
+              )
+              .map((group) => {
+                const origIdx = skills.findIndex(
+                  (s) => s.category === group.category
+                );
+                const icons = [Server, Layout, Wrench, ShieldCheck];
+                const Icon = icons[origIdx % icons.length];
+                const colSpans = [
+                  "lg:col-span-7",
+                  "lg:col-span-5",
+                  "lg:col-span-5",
+                  "lg:col-span-7",
+                ];
+                const cardGradients = [
+                  "from-[#1D1410] via-[#14100E] to-[#0D0B0A]",
+                  "from-[#191411] via-[#13100E] to-[#0C0A0A]",
+                  "from-[#161311] via-[#12100E] to-[#0C0A09]",
+                  "from-[#1A1411] via-[#14100E] to-[#0D0B0A]",
+                ];
+                const microBadges = [
+                  "API • MVC • SQL",
+                  "UI • RESPONSIVE",
+                  "WORKFLOW • GIT",
+                  "QUALITY • DATA",
+                ];
+
+                const spanClass =
+                  activeSkillTab === "Semua"
+                    ? colSpans[origIdx % colSpans.length]
+                    : "lg:col-span-12";
+
+                return (
+                  <div
+                    key={group.category}
+                    className={`${spanClass} group relative overflow-hidden rounded-[28px] border border-[#29231E] bg-gradient-to-br ${
+                      cardGradients[origIdx % cardGradients.length]
+                    } p-7 sm:p-8 hover:border-[#E88C5D]/45 transition duration-300`}
+                  >
+                    {/* Kilau halus saat disentuh */}
+                    <div className="gloss-beam-hover pointer-events-none absolute inset-y-0 z-10 w-1/2 opacity-35" />
+                    {/* Ambient corner aura */}
+                    <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#E06D3B]/10 blur-3xl group-hover:bg-[#E06D3B]/20 transition duration-500" />
+                    {/* Watermark angka editorial */}
+                    <span className="pointer-events-none select-none absolute -bottom-5 right-6 font-serif-editorial italic text-[92px] leading-none text-[#E88C5D]/[0.06] group-hover:text-[#E88C5D]/[0.12] transition duration-500">
+                      0{origIdx + 1}
+                    </span>
+
+                    <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
+                      <div className="flex items-center gap-3.5">
+                        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[#E88C5D]/25 bg-[#E88C5D]/10 text-[#E88C5D]">
+                          <Icon className="h-5 w-5" />
+                        </div>
+                        <div>
+                          <h3 className="text-lg sm:text-xl font-bold text-[#FAF7F2]">
+                            {group.category}
+                          </h3>
+                          <p className="mt-0.5 text-xs sm:text-sm text-[#8C837A]">
+                            {group.description}
+                          </p>
+                        </div>
                       </div>
-                      <div className="h-1.5 w-full rounded-full bg-stone-800/60 overflow-hidden">
-                        <div
-                          className="h-full rounded-full bg-gradient-to-r from-[#E06D3B] to-[#F3C68F]"
-                          style={{ width: `${sk.level}%` }}
-                        />
-                      </div>
+
+                      <span className="rounded-full border border-[#2D251F] bg-[#0C0A09]/70 px-3 py-1 font-mono text-[10px] tracking-widest text-[#E88C5D]/80">
+                        {microBadges[origIdx % microBadges.length]}
+                      </span>
                     </div>
-                  ))}
-                </div>
-              </div>
-            ))}
+
+                    <div className="relative z-10 mt-6 flex flex-wrap gap-2.5 pt-5 border-t border-[#26201B]/80">
+                      {group.items.map((sk) => (
+                        <span
+                          key={sk}
+                          className="inline-flex items-center gap-2 rounded-full border border-[#322922] bg-[#0C0A09]/75 px-4 py-2 text-xs sm:text-[13px] font-medium text-[#F5F2EB] transition duration-200 hover:-translate-y-0.5 hover:border-[#E88C5D]/60 hover:bg-[#E88C5D]/10 hover:text-[#FAF7F2]"
+                        >
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#E88C5D]" />
+                          <span>{sk}</span>
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
           </div>
         </section>
 

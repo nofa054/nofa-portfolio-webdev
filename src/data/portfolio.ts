@@ -56,7 +56,6 @@ export const portfolioData = {
     whatsapp: "https://wa.me/6281234567890",
     github: "https://github.com/nofa054",
     githubUsername: "nofa054",
-    linkedin: "https://www.linkedin.com/in/nofa-amandasari-47643a312",
     cvUrl: "/cv-nofa-amandasari.pdf",
   },
 

@@ -5,7 +5,6 @@ import { portfolioData, Certification } from "@/data/portfolio";
 import {
   ExternalLink,
   Github,
-  Linkedin,
   Mail,
   MapPin,
   Download,
@@ -734,15 +733,6 @@ export default function PortfolioPage() {
               >
                 <Mail className="h-4 w-4" />
                 <span>{profile.email}</span>
-              </a>
-              <a
-                href={profile.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-[#332B25] bg-[#161311] px-6 py-3.5 text-xs sm:text-sm font-semibold text-[#F5F2EB] hover:border-[#E88C5D]/50 transition"
-              >
-                <Linkedin className="h-4 w-4" />
-                <span>LinkedIn</span>
               </a>
               <a
                 href={profile.github}

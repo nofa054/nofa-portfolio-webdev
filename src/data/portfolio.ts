@@ -188,6 +188,26 @@ export const portfolioData = {
       ],
       repoUrl: "https://github.com/nofa054/webcraft-pos",
     },
+    {
+      id: "ai-restaurant",
+      title: "AI Restaurant — Sistem Manajemen & Asisten Restoran",
+      category: "Web Application",
+      role: "Fullstack Web Developer",
+      imageUrl: "/projects/resto-1.png",
+      images: ["/projects/resto-1.png", "/projects/resto-2.png"],
+      description:
+        "Aplikasi manajemen restoran berbasis web untuk mengelola kategori dan daftar menu, pencatatan penjualan harian, ulasan pelanggan, serta dukungan dashboard administrasi. Sistem mengintegrasikan frontend Next.js dengan backend Laravel REST API dan fitur kecerdasan buatan untuk membantu menghasilkan deskripsi menu serta menyediakan asisten percakapan berbasis Gemini.",
+      tech: [
+        "Laravel 13",
+        "Next.js 16",
+        "React",
+        "REST API",
+        "Gemini AI",
+        "Tailwind CSS",
+        "TypeScript",
+      ],
+      repoUrl: "https://github.com/nofa054/ai-restaurant",
+    },
   ] as Project[],
 
   experiences: [

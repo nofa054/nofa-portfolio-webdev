@@ -629,16 +629,28 @@ export default function PortfolioPage() {
                         ))}
                       </div>
 
-                      <a
-                        href={project.repoUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="shrink-0 inline-flex items-center gap-1.5 text-xs font-bold text-[#E88C5D] hover:underline"
-                      >
-                        <Github className="h-3.5 w-3.5" />
-                        <span>Lihat di GitHub</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </a>
+                      <div className="flex flex-wrap items-center gap-4 shrink-0">
+                        {project.excelUrl && (
+                          <a
+                            href={project.excelUrl}
+                            download
+                            className="inline-flex items-center gap-1.5 rounded-full border border-[#332B25] bg-[#0C0A09] px-3.5 py-1.5 text-xs font-semibold text-[#FAF7F2] hover:border-[#E88C5D]/60 transition"
+                          >
+                            <Download className="h-3.5 w-3.5 text-[#E88C5D]" />
+                            <span>Unduh Contoh Excel</span>
+                          </a>
+                        )}
+                        <a
+                          href={project.repoUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-[#E88C5D] hover:underline"
+                        >
+                          <Github className="h-3.5 w-3.5" />
+                          <span>Lihat di GitHub</span>
+                          <ArrowUpRight className="h-3.5 w-3.5" />
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>

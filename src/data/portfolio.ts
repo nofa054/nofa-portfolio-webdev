@@ -15,12 +15,17 @@ export interface SkillGroup {
 export interface Project {
   id: string;
   title: string;
-  category: "Web & Database" | "Web Application" | "Sistem Informasi";
+  category:
+    | "Web & Database"
+    | "Web Application"
+    | "Sistem Informasi"
+    | "Data & Excel";
   description: string;
   role: string;
   imageUrl: string;
   images?: string[];
   tech: string[];
+  excelUrl?: string;
   liveUrl?: string;
   repoUrl: string;
 }
@@ -77,8 +82,8 @@ export const portfolioData = {
 
   stats: [
     { label: "IPK Akademik", value: "3.63", sub: "Skala 4.00 • UNIMUS" },
-    { label: "Proyek Web", value: "3+", sub: "PHP, Laravel & React/Next.js" },
-    { label: "Sertifikat", value: "6+", sub: "Komdigi, Oracle Academy & MySkill" },
+    { label: "Proyek & Karya", value: "5+", sub: "Web, Database & Data Excel" },
+    { label: "Sertifikat", value: "7+", sub: "Komdigi, Oracle Academy & MySkill" },
   ],
 
   valuePillars: [
@@ -233,6 +238,26 @@ export const portfolioData = {
         "TypeScript",
       ],
       repoUrl: "https://github.com/nofa054/ai-restaurant",
+    },
+    {
+      id: "online-retail-rfm",
+      title:
+        "Analisis Segmentasi Pelanggan (RFM) & Laporan Interaktif Excel",
+      category: "Data & Excel",
+      role: "Data & Excel Analyst",
+      imageUrl: "/projects/rfm-dashboard.jpg",
+      images: ["/projects/rfm-dashboard.jpg", "/projects/rfm-pareto.png"],
+      description:
+        "Mengolah 779.425 transaksi ritel bersih (5.878 pelanggan dari 41 negara) untuk mengelompokkan segmen pelanggan dan menemukan kontributor pendapatan utama. Menggunakan SQLite untuk kueri analitik, Python (K-Means Clustering K=4 & analisis Pareto 80/20), serta menyusun dashboard dan laporan Microsoft Excel 4 sheet lengkap dengan rumus dinamis (COUNTA, SUM, AVERAGE, COUNTIF), conditional formatting, dan 4 grafik bawaan.",
+      tech: [
+        "Microsoft Excel",
+        "SQL / SQLite",
+        "Python (K-Means)",
+        "Pareto Analysis",
+        "HTML Dashboard",
+      ],
+      excelUrl: "/files/rfm_segmentation.xlsx",
+      repoUrl: "https://github.com/nofa054/Online-Retail-II-UCI",
     },
   ] as Project[],
 

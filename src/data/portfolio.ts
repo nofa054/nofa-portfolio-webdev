@@ -245,8 +245,12 @@ export const portfolioData = {
         "Analisis Segmentasi Pelanggan (RFM) & Laporan Interaktif Excel",
       category: "Data & Excel",
       role: "Data & Excel Analyst",
-      imageUrl: "/projects/rfm-dashboard.jpg",
-      images: ["/projects/rfm-dashboard.jpg", "/projects/rfm-pareto.png"],
+      imageUrl: "/projects/rfm-excel.png",
+      images: [
+        "/projects/rfm-excel.png",
+        "/projects/rfm-dashboard.jpg",
+        "/projects/rfm-pareto.png",
+      ],
       description:
         "Mengolah 779.425 transaksi ritel bersih (5.878 pelanggan dari 41 negara) untuk mengelompokkan segmen pelanggan dan menemukan kontributor pendapatan utama. Menggunakan SQLite untuk kueri analitik, Python (K-Means Clustering K=4 & analisis Pareto 80/20), serta menyusun dashboard dan laporan Microsoft Excel 4 sheet lengkap dengan rumus dinamis (COUNTA, SUM, AVERAGE, COUNTIF), conditional formatting, dan 4 grafik bawaan.",
       tech: [

@@ -246,23 +246,24 @@ export default function PortfolioPage() {
             <div className="lg:col-span-8 space-y-6">
               <p className="text-justify text-base sm:text-lg leading-relaxed text-[#B8B0A4]">
                 Saya merupakan lulusan S1 Informatika Universitas Muhammadiyah
-                Semarang dengan IPK 3.63 / 4.00 yang memiliki minat utama di
-                bidang Frontend dan Fullstack Web Development. Saya terbiasa
-                membangun antarmuka web yang responsif, merancang struktur
-                database relasional yang rapi, serta menghubungkan aplikasi web
-                dengan layanan backend.
+                Semarang (IPK 3.63 / 4.00) dengan pengalaman magang Web
+                Developer (backend dan database) serta proyek freelance.
+                Menguasai PHP, Laravel, JavaScript, Next.js, Python, SQL, dan
+                Microsoft Excel, serta tertarik pada bidang IT dan pengembangan
+                web—terutama pembuatan website, pengelolaan data, dan sistem
+                informasi.
               </p>
 
               <p className="text-justify text-sm sm:text-base leading-relaxed text-[#B8B0A4]">
                 Melalui pengalaman freelance, magang, dan proyek kuliah, saya
-                telah mengerjakan pengembangan serta penataan halaman dan
-                formulir dokumen sertifikasi (APL) untuk website LSP UNIMUS
-                menggunakan WordPress Elementor, membangun modul backend dan
-                database pada sistem manajemen aset RuangKu (SIMABAR) di
-                Dinkominfotik Kabupaten Brebes untuk mengelola 800+ data
-                inventaris, hingga mengintegrasikan dashboard Laravel dengan
-                model prediksi kualitas jaringan berbasis Python (LSTM) untuk
-                tugas akhir.
+                telah mengerjakan pengembangan serta penataan halaman utama,
+                profil, skema sertifikasi, layanan, dan informasi untuk website
+                LSP UNIMUS menggunakan WordPress Elementor, membangun modul
+                backend dan database pada sistem manajemen aset RuangKu
+                (SIMABAR) di Dinkominfotik Kabupaten Brebes untuk mengelola 800+
+                data inventaris, hingga mengintegrasikan dashboard Laravel
+                dengan model prediksi kualitas jaringan berbasis Python (LSTM)
+                untuk tugas akhir.
               </p>
 
               <div className="grid grid-cols-3 gap-6 pt-6 border-t border-[#26201B]">
@@ -718,10 +719,10 @@ export default function PortfolioPage() {
               Tertarik Bekerja Sama?
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm sm:text-base text-[#B8B0A4]">
-              Terbuka untuk kesempatan karir sebagai{" "}
+              Terbuka untuk kesempatan karir di bidang{" "}
               <strong className="text-[#FAF7F2]">
-                Web Developer (Frontend, Backend, maupun Fullstack) dan
-                Pengembang Sistem Informasi
+                Web Development, Pengelolaan Data, dan Pengembangan Sistem
+                Informasi
               </strong>
               .
             </p>

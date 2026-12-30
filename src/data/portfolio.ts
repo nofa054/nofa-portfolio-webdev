@@ -30,18 +30,20 @@ export interface Certification {
 export const portfolioData = {
   profile: {
     name: "Nofa Amandasari",
-    role: "Frontend & Fullstack Web Developer",
+    role: "Web Developer & Pengembang Sistem Informasi",
     tagline:
-      "Berfokus membangun antarmuka web yang responsif dan sistem backend berbasis database relasional menggunakan Next.js, React, Laravel, dan MySQL. Terbiasa mengelola struktur kode yang rapi serta mengintegrasikan pemrosesan data Python ke dalam aplikasi web.",
+      "Berfokus pada pembuatan website, pengelolaan data, dan sistem informasi menggunakan PHP, Laravel, JavaScript, Next.js, Python, dan SQL. Berpengalaman dalam magang Web Developer (backend & database) serta proyek freelance.",
     heroChips: [
       "PHP",
       "Laravel",
-      "MVC Architecture",
-      "MySQL / MariaDB",
       "JavaScript",
-      "React & Next.js",
+      "Next.js",
+      "React",
+      "HTML & CSS",
       "Tailwind CSS",
-      "REST API",
+      "Python",
+      "MySQL / SQL",
+      "Microsoft Excel",
       "Git & GitHub",
     ],
     location: "Semarang, Jawa Tengah",
@@ -217,13 +219,11 @@ export const portfolioData = {
       period: "November 2026",
       type: "Freelance",
       description: [
-        "Membangun dan menyesuaikan antarmuka halaman utama, profil, skema sertifikasi, layanan, informasi, serta formulir dokumen sertifikasi (APL) menggunakan WordPress Elementor agar responsif, rapi, dan mudah dinavigasi pengguna.",
+        "Membangun dan menyesuaikan halaman utama, profil, skema sertifikasi, layanan, dan informasi menggunakan WordPress Elementor agar responsif, rapi, dan mudah dinavigasi pengguna.",
       ],
       skills: [
         "WordPress & Elementor",
-        "HTML & CSS",
         "Desain Responsif",
-        "Formulir Dokumen (APL)",
       ],
     },
     {
@@ -295,6 +295,12 @@ export const portfolioData = {
       issuer: "MySkill",
       year: "1 November 2026",
       imageUrl: "/certificates/myskill-sql.png",
+    },
+    {
+      name: "Microsoft Excel Basic (Skill Specialization — 8 Hours)",
+      issuer: "MySkill",
+      year: "2 November 2026",
+      imageUrl: "/certificates/myskill-excel.png",
     },
   ] as Certification[],
 };

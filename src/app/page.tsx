@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { portfolioData, Certification } from "@/data/portfolio";
+import { TechIcon } from "@/components/TechIcon";
 import {
   ExternalLink,
   Github,
@@ -14,10 +15,14 @@ import {
   ZoomIn,
   ChevronLeft,
   ChevronRight,
-  Server,
-  Layout,
+  Code2,
+  Database,
   Wrench,
+  Sparkles,
+  Layers,
+  Globe,
   ShieldCheck,
+  CheckCircle2,
 } from "lucide-react";
 
 export default function PortfolioPage() {
@@ -327,7 +332,7 @@ export default function PortfolioPage() {
                 const origIdx = skills.findIndex(
                   (s) => s.category === group.category
                 );
-                const icons = [Server, Layout, Wrench, ShieldCheck];
+                const icons = [Code2, Database, Wrench, Sparkles];
                 const Icon = icons[origIdx % icons.length];
                 const colSpans = [
                   "lg:col-span-7",
@@ -342,16 +347,34 @@ export default function PortfolioPage() {
                   "from-[#1A1411] via-[#14100E] to-[#0D0B0A]",
                 ];
                 const microBadges = [
-                  "API • MVC • SQL",
-                  "UI • RESPONSIVE",
-                  "WORKFLOW • GIT",
-                  "QUALITY • DATA",
+                  "WEB • API • MVC",
+                  "SQL • EXCEL • BI",
+                  "GIT • NODE • TOOLS",
+                  "SOFT SKILLS • BAHASA",
                 ];
 
                 const spanClass =
                   activeSkillTab === "Semua"
                     ? colSpans[origIdx % colSpans.length]
                     : "lg:col-span-12";
+
+                const isNonTechnicalCard = origIdx === 3;
+
+                const renderFallbackIcon = (skillName: string) => {
+                  if (skillName.includes("API")) {
+                    return <Globe className="h-4 w-4 text-[#E88C5D]" />;
+                  }
+                  if (skillName.includes("MVC")) {
+                    return <Layers className="h-4 w-4 text-[#E88C5D]" />;
+                  }
+                  if (skillName.includes("SQL")) {
+                    return <Database className="h-4 w-4 text-[#E88C5D]" />;
+                  }
+                  if (skillName.includes("CSRF") || skillName.includes("Auth")) {
+                    return <ShieldCheck className="h-4 w-4 text-[#E88C5D]" />;
+                  }
+                  return <Wrench className="h-4 w-4 text-[#E88C5D]" />;
+                };
 
                 return (
                   <div
@@ -389,17 +412,49 @@ export default function PortfolioPage() {
                       </span>
                     </div>
 
-                    <div className="relative z-10 mt-6 flex flex-wrap gap-2.5 pt-5 border-t border-[#26201B]/80">
-                      {group.items.map((sk) => (
-                        <span
-                          key={sk}
-                          className="inline-flex items-center gap-2 rounded-full border border-[#322922] bg-[#0C0A09]/75 px-4 py-2 text-xs sm:text-[13px] font-medium text-[#F5F2EB] transition duration-200 hover:-translate-y-0.5 hover:border-[#E88C5D]/60 hover:bg-[#E88C5D]/10 hover:text-[#FAF7F2]"
-                        >
-                          <span className="h-1.5 w-1.5 rounded-full bg-[#E88C5D]" />
-                          <span>{sk}</span>
-                        </span>
-                      ))}
-                    </div>
+                    {isNonTechnicalCard ? (
+                      <div className="relative z-10 mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 pt-5 border-t border-[#26201B]/80">
+                        {group.items.map((sk) => (
+                          <div
+                            key={sk.name}
+                            className="flex items-center gap-3 rounded-2xl border border-[#2D251F]/80 bg-[#0C0A09]/60 px-4 py-3 text-xs sm:text-[13px] font-medium text-[#F5F2EB] transition duration-200 hover:border-[#E88C5D]/50 hover:bg-[#1A1411]"
+                          >
+                            <CheckCircle2 className="h-4 w-4 shrink-0 text-[#E88C5D]" />
+                            <span>{sk.name}</span>
+                          </div>
+                        ))}
+                      </div>
+                    ) : (
+                      <div className="relative z-10 mt-6 flex flex-wrap gap-2.5 pt-5 border-t border-[#26201B]/80">
+                        {group.items.map((sk) => (
+                          <div
+                            key={sk.name}
+                            className="group/chip inline-flex items-center gap-2.5 rounded-2xl border border-[#322922] bg-[#0C0A09]/80 px-3.5 py-2 text-xs sm:text-[13px] font-medium text-[#F5F2EB] transition duration-200 hover:-translate-y-0.5 hover:border-[#E88C5D]/55 hover:bg-[#1A1411]"
+                          >
+                            <span
+                              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl border border-[#2B231D] bg-[#161311] transition duration-200 group-hover/chip:scale-105"
+                              style={
+                                sk.accent
+                                  ? {
+                                      boxShadow: `0 0 14px -4px ${sk.accent}55`,
+                                    }
+                                  : undefined
+                              }
+                            >
+                              {sk.icon ? (
+                                <TechIcon
+                                  name={sk.icon}
+                                  className="h-[18px] w-[18px]"
+                                />
+                              ) : (
+                                renderFallbackIcon(sk.name)
+                              )}
+                            </span>
+                            <span>{sk.name}</span>
+                          </div>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 );
               })}

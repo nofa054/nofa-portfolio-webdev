@@ -1,3 +1,17 @@
+import type { TechIconKey } from "@/components/TechIcon";
+
+export interface SkillItem {
+  name: string;
+  icon?: TechIconKey;
+  accent?: string;
+}
+
+export interface SkillGroup {
+  category: string;
+  description: string;
+  items: SkillItem[];
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -84,54 +98,65 @@ export const portfolioData = {
 
   skills: [
     {
-      category: "Backend & Database",
+      category: "Pemrograman & Web",
       description:
-        "Pengelolaan logika server, struktur database relasional, autentikasi, dan integrasi API.",
+        "Teknologi utama untuk membangun antarmuka responsif, logika server, REST API, dan integrasi web.",
       items: [
-        "PHP",
-        "Laravel",
-        "Arsitektur MVC",
-        "MySQL / MariaDB",
-        "REST API",
-        "Auth & Proteksi CSRF",
+        { name: "PHP", icon: "php", accent: "#777BB4" },
+        { name: "Laravel", icon: "laravel", accent: "#FF2D20" },
+        { name: "JavaScript", icon: "javascript", accent: "#F7DF1E" },
+        { name: "React.js", icon: "react", accent: "#61DAFB" },
+        { name: "Next.js", icon: "nextjs", accent: "#FFFFFF" },
+        { name: "HTML", icon: "html", accent: "#E34F26" },
+        { name: "CSS", icon: "css", accent: "#1572B6" },
+        { name: "Tailwind CSS", icon: "tailwind", accent: "#38BDF8" },
+        { name: "Bootstrap 5", icon: "bootstrap", accent: "#7952B3" },
+        { name: "Python", icon: "python", accent: "#3776AB" },
+        { name: "Flask", icon: "flask", accent: "#E88C5D" },
+        { name: "WordPress", icon: "wordpress", accent: "#21759B" },
+        { name: "REST API", accent: "#E88C5D" },
+        { name: "Arsitektur MVC", accent: "#E88C5D" },
+        { name: "Auth & Proteksi CSRF", accent: "#E88C5D" },
       ],
     },
     {
-      category: "Frontend",
+      category: "Database, Data & Produktivitas",
       description:
-        "Pembuatan antarmuka web yang responsif, rapi, dan interaktif untuk berbagai perangkat.",
+        "Perancangan basis data relasional, pengolahan query, serta visualisasi dan analisis data.",
       items: [
-        "JavaScript",
-        "React.js",
-        "Next.js",
-        "HTML & CSS",
-        "Tailwind CSS",
-        "Bootstrap 5",
+        { name: "SQL", accent: "#E88C5D" },
+        { name: "MySQL / MariaDB", icon: "mysql", accent: "#4479A1" },
+        { name: "Oracle", icon: "oracle", accent: "#F80000" },
+        { name: "Microsoft Excel", icon: "excel", accent: "#217346" },
+        { name: "Power BI", icon: "powerbi", accent: "#F2C811" },
       ],
     },
     {
-      category: "Tools & Alur Kerja",
+      category: "Alat & Alur Kerja",
       description:
-        "Perangkat pengembangan modern untuk kolaborasi kode dan efisiensi pengerjaan proyek.",
+        "Perangkat pengembangan untuk kolaborasi kode, debugging, dan dokumentasi proyek.",
       items: [
-        "Git & GitHub",
-        "Node.js & npm",
-        "VS Code",
-        "AI-Assisted Development",
+        { name: "Git", icon: "git", accent: "#F05032" },
+        { name: "GitHub", icon: "github", accent: "#FFFFFF" },
+        { name: "Node.js", icon: "nodejs", accent: "#5FA04E" },
+        { name: "VS Code", icon: "vscode", accent: "#007ACC" },
+        { name: "Debugging & Dokumentasi", accent: "#E88C5D" },
       ],
     },
     {
-      category: "Pendukung & Praktik Teknis",
+      category: "Non-Teknis & Bahasa",
       description:
-        "Kemampuan pengujian, dokumentasi, serta pengolahan data dan basis data lanjutan.",
+        "Keterampilan kerja tim, komunikasi, dan kesiapan beradaptasi di lingkungan kerja IT.",
       items: [
-        "Debugging & Optimasi",
-        "Dokumentasi Teknis",
-        "Python & Flask",
-        "Oracle SQL",
+        { name: "Pemecahan Masalah" },
+        { name: "Komunikasi" },
+        { name: "Kerja Sama Tim" },
+        { name: "Cepat Belajar & Adaptif" },
+        { name: "Bahasa Indonesia (Aktif)" },
+        { name: "Bahasa Inggris (Dasar)" },
       ],
     },
-  ],
+  ] as SkillGroup[],
 
   projects: [
     {

@@ -17,7 +17,10 @@ export type TechIconKey =
   | "oracle"
   | "git"
   | "github"
-  | "vscode";
+  | "vscode"
+  | "wordpress"
+  | "excel"
+  | "powerbi";
 
 export function TechIcon({
   name,
@@ -303,6 +306,47 @@ export function TechIcon({
             fill="#007ACC"
           />
           <path d="M17.5 7.4 11.4 12l6.1 4.6V7.4Z" fill="#0C0A09" opacity="0.45" />
+        </svg>
+      );
+
+    case "wordpress":
+      return (
+        <svg viewBox="0 0 24 24" className={className} fill="none">
+          <circle cx="12" cy="12" r="10" fill="#21759B" />
+          <path
+            d="M6.8 8.6 9.3 16l2.1-5.5 2.2 5.5 2.6-7.4"
+            stroke="#FFFFFF"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      );
+
+    case "excel":
+      return (
+        <svg viewBox="0 0 24 24" className={className} fill="none">
+          <rect x="4" y="3" width="16" height="18" rx="3" fill="#217346" />
+          <path
+            d="M12 3h5a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-5V3Z"
+            fill="#33C481"
+            opacity="0.28"
+          />
+          <path
+            d="M8.7 8.7 15.3 15.3m0-6.6-6.6 6.6"
+            stroke="#FFFFFF"
+            strokeWidth="2"
+            strokeLinecap="round"
+          />
+        </svg>
+      );
+
+    case "powerbi":
+      return (
+        <svg viewBox="0 0 24 24" className={className} fill="none">
+          <rect x="4.5" y="12" width="4" height="8.5" rx="1.2" fill="#C88A00" />
+          <rect x="10" y="8" width="4" height="12.5" rx="1.2" fill="#E6AD10" />
+          <rect x="15.5" y="3.8" width="4" height="16.7" rx="1.2" fill="#F2C811" />
         </svg>
       );
   }
